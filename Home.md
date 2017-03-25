@@ -1,5 +1,5 @@
 Welcome to the myretail-rest wiki! 
-My Retail API how to run? (This document applies on current  folder)
+My Retail API [Recording on My Machine](https://www.youtube.com/watch?v=cets3MrKvCU&t=1s)? (This document applies on current  folder)
 
 There is one more zip attached [myretail-rest](https://github.com/atultiwariatul/myretail-rest) (Purpose to make this project was to demonstrate all the latest feature of REST services, Latest Spring Boot features, HATEOS, And using out of the box services provided by Spring, Pagination, Page View etc. Used repositories so that If in near future we want to change MongoRepository to JPA repository we can easily do that without doing much changes.)
 
