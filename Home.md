@@ -31,7 +31,7 @@ c. Collection merchants is created with one record.
 10. Embedded tomat container should be running with below mention INFO level message “2016-06-06 02:30:14.460  INFO 28190 --- [           main] c.a.r.configs.RetailApplicationConfig    : Started RetailApplicationConfig”.
 11. Open Browser and hit url http://localhost:8080/swagger-ui.html
 12.  You should be seeing below image
-![Screenshot 1]([[https://github.com/atultiwariatul/retail-rest/blob/master/retail-rest/img/8MXQa7.png]])
+![](https://github.com/atultiwariatul/retail-rest/blob/master/retail-rest/img/8MXQa7.png)
 
 merchant-rest-controller: merchant rest controller is a Rest Service (which is hosted by http://api.merchants.target.com) from which we will get the merchant data by providing merchantId. This service is only exposing one operation GET (Since It’s running on our local system; url will be http://localhost:8080/merchants/{merchantId}  This URL can be controller through rest.merchant.url defined in application.properties).
 
@@ -42,14 +42,14 @@ This Service is only ment to demonstrate that how to consume another webservice 
 How It will work:
 1. Click on merchant-rest-controller which will look like below picture, there is a input box called merchantId: we have to insert merchantId to get the merchantDetails from back-end (Use the _id of the data inserted in merchants collection when Test Cases were executed first time). 
 2. Click button “Try it out” It will give you the merchant details  from mongodb.
-
+![](https://github.com/atultiwariatul/retail-rest/blob/master/retail-rest/img/ptb4eY.png)
 
 
 Retail-rest-controller: This Rest Controller will host products services with below mentioned operations 
 GET,PUT,POST,OPTIONS.
 
 Services hosted by this Rest Controller will be similar to the below images
-
+![](https://github.com/atultiwariatul/retail-rest/blob/master/retail-rest/img/1QMy0f.png)
 
 1. service is to get all the details with GET Request.
 2. POST request under /products collection which will create a new collection under products. 
