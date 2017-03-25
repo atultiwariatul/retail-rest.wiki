@@ -1,8 +1,7 @@
-Welcome to the retail-rest wiki!
-Welcome to the myretail-rest wiki! (Have to update the Content as it is just a Copy paste from a Word Document)
-My Retail API how to run? (This document applies on retail-rest.zip folder)
+Welcome to the myretail-rest wiki! 
+My Retail API how to run? (This document applies on current  folder)
 
-There is one more zip attached myretail-rest.zip (Purpose to make this project was to demonstrate all the latest feature of REST services, Latest Spring Boot features, HATEOS, And using out of the box services provided by Spring, Pagination, Page View etc. Used repositories so that If in near future we want to change MongoRepository to JPA repository we can easily do that without doing much changes.)
+There is one more zip attached [myretail-rest](https://github.com/atultiwariatul/myretail-rest) (Purpose to make this project was to demonstrate all the latest feature of REST services, Latest Spring Boot features, HATEOS, And using out of the box services provided by Spring, Pagination, Page View etc. Used repositories so that If in near future we want to change MongoRepository to JPA repository we can easily do that without doing much changes.)
 
 
 Assumptions:
@@ -13,7 +12,7 @@ A mongo db instance is running and accessible
 Only findById (Get request /products/{productId}) in product Rest Service will aggregate merchant data from merchant Service.
 Due to Time Constraint I was not explaining much here in the Doc, but for any further clarification I am available to explain this on Skype (atultiwariatul)
 
-1. Download retail-rest.zip .
+1.  Download retail-rest.zip .
 2. unzip retail-rest.zip folder
 3. cd retail-rest
 4. ensure maven is installed.
